@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Amour</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Верхняя панель -->
+<div class="topbar">
+  <div class="logo">Amour</div>
+  <div class="search-box">
+    <input type="text" placeholder="Поиск по каталогу..." id="search-input" oninput="filterProducts()">
+  </div>
+  <div class="top-actions">
+    <button id="theme-toggle" onclick="toggleTheme()" class="icon-btn">🌙</button>
+    <a href="#" onclick="navigateTo('wishlist')">🤍  <span class="badge" id="wishlist-count">0</span></a>
+    <a href="#" onclick="navigateTo('cart')">🛒  <span class="badge" id="cart-count">0</span></a>
+    <a href="#" onclick="navigateTo('profile')" id="profile-link">👤 ЛК</a>
+  </div>
+</div>
+
+  <!-- Кнопки: женщинам, мужчинам, детям -->
+  <div class="gender-tabs">
+    <button class="gender-btn active" onclick="filterByGender('all')">Все</button>
+    <button class="gender-btn" onclick="filterByGender('women')">Женщинам</button>
+    <button class="gender-btn" onclick="filterByGender('men')">Мужчинам</button>
+    <button class="gender-btn" onclick="filterByGender('kids')">Детям</button>
+  </div>
+    
+
+  <!-- Основной контейнер -->
+  <div class="main-content" id="app-root">
+    <!-- Сюда подгружаются страницы: home, cart, wishlist, checkout -->
+  </div>
+
+  <!-- Подвал -->
+  <footer class="footer">
+    <div class="footer-content">
+      <h3>Amour</h3>
+      <p>Это онлайн-площадка для модного шопинга. Здесь собраны более 4 тысяч мировых и российских брендов и более 5 миллионов товаров: одежда, обувь, косметика, товары для детей и дома. Быстрая доставка, примерка перед покупкой, программа скидок и бонусов — мы делаем всё, чтобы шопинг был приятным и удобным.</p>
+      <p>© 2025 Amour. Все права защищены.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
